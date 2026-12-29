@@ -158,5 +158,4 @@ The scripts require the MM-Fit data and configuration of the dataset, output and
 - [MM-Fit source repository](https://github.com/KDMStromback/mm-fit)
 - Strömbäck, D., Huang, S., and Radu, V. (2020). *MM-Fit: Multimodal Deep Learning for Automatic Exercise Logging across Sensing Devices*. [DOI](https://doi.org/10.1145/3432701)
 
-Figures are sourced from the project authors' diploma thesis and motion visualisations. The architecture diagrams have been redrawn in English using the implemented models. The accuracy chart uses the numerical results reported in the thesis.
-
+Figures are sourced from the project authors' diploma thesis and motion visualisations. The architecture diagrams are reproduced from the diploma thesis with English figure captions. The accuracy chart uses the numerical results reported in the thesis.
